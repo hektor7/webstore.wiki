@@ -2,7 +2,7 @@
 
 ## What's it the Dispatcher Servlet?
 
-The Dispatcher Servlet is a servlet that have the responsability of to receive all request and redirect the request to invoke the correct method from the controller layer. The Dispatcher Servlet uses the @RequestMapping annotation (located in the Controllers) to do it.
+The Dispatcher Servlet is a servlet that have the responsability of to receive all request and redirect the request to invoke the correct method from the controller layer. The Dispatcher Servlet uses the `@RequestMapping` annotation (located in the Controllers) to do it.
 
 ## Where is configured?
 
